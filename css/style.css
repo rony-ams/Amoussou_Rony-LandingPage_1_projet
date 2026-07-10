@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* la taille de chaque bloc */
+}
+/* hauteur entre ligne */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* le header commencence ici=================================================================== */
+
+header {
+    background-color: #2b7adbd4;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+   /* pour que le hearder ne bouge pas, j'ai mis(fixed=MDN),on peut aussi mettre (static),ou(sticky),mais sticky n'est pas bon */
+    position: fixed;                    
+    width: 100%;
+    top: 0;
+    z-index: 1000;  /* met une icon devant l'autre MDN */
+}
+
+.bar_de_navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Conteneur du logo et du texte (logo et Webdev) */
+.div_de_logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* logo_ecole*/
+.logo-image {
+    width: 50px;
+    height: 50px;
+    background-image: url('../images/logo2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Texte à côté du logo */
+.site-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Menu de navigation */
+.menu_de_navigation {
+    display: flex;
+    list-style: none;
+    gap: 2em;
+}
+
+.lien_acceuil {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    position: relative;
+}
+
+
+
+
+
+/* le main commence ici (les grandes lignes sans specificité)*/
+main {
+    margin-top: 80px; /* Si tu as un header fixe */
+    min-height: 500px; /* Hauteur minimum pour voir l'image */
+    
+    /* Image de fond */
+    background-image: linear-gradient(to bottom, rgba(52, 87, 143, 0.308), rgba(141, 158, 243, 0.135)),url('../images/hans-university-hospital-ulm-1366019_1920.jpg'); /* Ton image */
+    
+    /* Pour centrer l'image correctement */
+    background-position: center;     /* Centre l'image horizontalement et verticalement */
+    background-repeat: no-repeat;     /* Empêche la répétition */
+    background-size: cover;           /* L'image couvre tout l'espace sans déformation */
+    
+  
+}
+
+section {
+    padding: 5rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.Les_titres {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #011528;
+}
+
+/*  HERO SECTION ============================================================================= */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    min-height: 600px;
+}
+
+
+.bloc_hero {
+    flex: 1;     /* espacement des blocs */
+}
+
+.bloc_hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.bloc_hero h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: #666;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 1s ease; /* sert a bouger commencer maintenant */
+}
+
+.btn-cta:hover {
+    background-color: #2980b9;
+}
+
+.image_hero {
+    flex: 1;
+    height: 400px;
+    background-image: url('../images/pershotam-malhi-GMXFig67lTQ-unsplash.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50px;
+}
+
+/* FORMATIONS ================================================================================ */
+.bloc_parent {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.toute_les_cartes {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+
+
+.formation-1 {           /* <!-- image formation 1 --> */
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../images/yeiferr-computer-4795762_1920.jpg');
+}
+
+.formation-2 {                 /* <!-- image formation 2 --> */
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../images/delphinmedia-circuit-board-409582_1920.jpg');
+}
+
+.formation-3 {           /* <!-- image formation 3 --> */
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../images/pershotam-malhi-GMXFig67lTQ-unsplash.jpg');
+}
+
+.description {
+    margin-bottom: 1em;
+    color: #666;
+}
+
+.couleur_durer {
+    color: #3498db;
+    font-weight: 500;
+}
+
+/*  AVANTAGES ================================================================================ */
+.bloc_avantages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* disposition des colomns */
+    gap: 2em;
+}
+#avantage-1{
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     background-image: url('../images/debby-hudson-asviIGR3CPE-unsplash.jpg');
+}
+#avantage-2{
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     background-image: url('../images/hans-university-hospital-ulm-1366019_1920.jpg');
+}
+#avantage-3{
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     background-image: url('../images/yeiferr-computer-4795762_1920.jpg');
+}
+#avantage-4{
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     background-image: url('../images/catia-climovich-c8odgm4qxRk-unsplash.jpg');
+}
+
+/*  TÉMOIGNAGES =============================================================================== */
+.bloc_temoignages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.temoignage {
+    background: #fdfdfd;
+    border-radius: 10px;
+    padding: 2em;
+    text-align: center;
+}
+
+.photo_temoignages {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1em;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.photo-1 {
+    background-image: url('../images/elfal.jpg');
+}
+
+.photo-2 {
+    background-image: url('../images/elfatou.jpg');
+}
+
+.citation {
+    font-style: italic;
+    margin: 1em 0;
+}
+.note {
+    font-size: 1.5em;
+}
+
+/* footer================================================================================== */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 4rem 5% 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.lien {
+    display: flex;
+    gap: 1rem;
+}
+/* reseau sociau */
+.lien_reseau {
+    display: block;
+    width: 30px;
+    height: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: opacity 0.3s ease;
+}
+
+.facebook {
+    background-image: url('../images/facebook.png');
+}
+
+.twitter {
+    background-image: url('../images/twitter.png');
+}
+
+.linkedin {
+    background-image: url('../images/raphaelsilva-linkedin-3000959_1920.png');
+}
+
+.instagram {
+    background-image: url('../images/instagram.png');
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 3em;
+    padding-top: 2em;
+    /* petit trait */
+    border-top: 1px solid #34495e; 
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
